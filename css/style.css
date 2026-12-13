@@ -242,3 +242,17 @@ p { margin: 0 0 1em; max-width: 68ch; }
   .dot { width: 22px; height: 26px; }
   .dot::before { width: 9px; height: 9px; }
 }
+
+/* keep the footer at the bottom on short pages */
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; }
+.timeline:first-child { margin-top: 0; }
+
+/* AITT intro: text + group photo */
+.aitt-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 48px); align-items: center; }
+.aitt-photo { margin: 0; padding: 10px; transform: rotate(-1deg); }
+.aitt-photo img { border-radius: 10px; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (max-width: 800px) {
+  .aitt-intro { grid-template-columns: minmax(0, 1fr); }
+  .aitt-photo { transform: none; }
+}
