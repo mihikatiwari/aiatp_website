@@ -1,0 +1,9 @@
+{
+  // Deploys this site to Cloudflare (Workers static assets, the new Cloudflare Pages).
+  // Pushed to main -> .github/workflows/deploy.yml runs `wrangler deploy`.
+  "name": "ai-princeton",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "."
+  }
+}
